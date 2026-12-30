@@ -1,0 +1,13 @@
+# ok-ww PC 端轻量依赖清单（严禁引入 MAA / ok-script 或重型深度学习/OCR 框架）
+
+# 第 1 阶段：串口通信与配置解析
+pyserial>=3.5
+PyYAML>=6.0
+
+# 第 2～3 阶段：画面采集与轻量 OpenCV 状态识别
+numpy>=1.26
+opencv-python>=4.9
+bettercam>=1.0.0; sys_platform == "win32"
+
+# 可选备用采集后端（双显卡笔记本 DXGI 异常时按需安装）
+# windows-capture>=1.3.0

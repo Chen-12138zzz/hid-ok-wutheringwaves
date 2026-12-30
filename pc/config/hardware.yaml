@@ -1,0 +1,58 @@
+serial:
+  port: auto
+  baudrate: 921600
+  heartbeat_interval_ms: 150
+  ping_timeout_s: 0.6
+timing:
+  key_tap_ms:
+    min: 45
+    max: 90
+    mean: 65
+    std: 11
+  mouse_click_ms:
+    min: 40
+    max: 80
+    mean: 58
+    std: 10
+  normal_attack_gap_ms:
+    min: 85
+    max: 145
+    mean: 112
+    std: 14
+  heavy_attack_hold_ms:
+    min: 520
+    max: 650
+    mean: 580
+    std: 30
+  action_gap_ms:
+    min: 55
+    max: 115
+    mean: 82
+    std: 14
+  wheel_step_gap_ms:
+    min: 40
+    max: 80
+    mean: 58
+    std: 10
+click_micro_jitter:
+  enabled: true
+  probability: 0.45
+  max_offset_px: 2
+  heavy_drift_min: 1
+  heavy_drift_max: 2
+mouse_motion:
+  bezier_offset_ratio_min: 0.05
+  bezier_offset_ratio_max: 0.18
+  bezier_max_offset_px: 65.0
+  ease_gamma_min: 0.88
+  ease_gamma_max: 1.15
+  step_interval_min_ms: 6.0
+  step_interval_max_ms: 14.0
+  mid_noise_px: 1.0
+  overshoot_enabled: true
+  overshoot_min_distance_px: 120.0
+  overshoot_probability: 0.35
+  overshoot_ratio_min: 0.02
+  overshoot_ratio_max: 0.05
+  min_duration_ms: 65.0
+  max_duration_ms: 480.0

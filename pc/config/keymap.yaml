@@ -1,0 +1,23 @@
+# 鸣潮 PC 端默认键位映射（与 PLAN.md 第 1.3 节一致）
+# 键名由 pc/hid/protocol.py 的 resolve_keycode 解析为 Arduino USBHIDKeyboard 键码
+
+skills:
+  resonance: "e"        # 共鸣技能
+  liberation: "r"       # 共鸣解放（大招）
+  echo: "q"             # 声骸技能
+  dodge: "shift"        # 闪避（预留）
+
+team_slots:
+  - "1"                 # 1 号位角色
+  - "2"                 # 2 号位角色
+  - "3"                 # 3 号位角色
+
+interaction:
+  interact: "f"         # 交互 / 吸收声骸
+  cancel: "esc"         # 取消误触弹窗
+
+movement:
+  forward: "w"
+  left: "a"
+  back: "s"
+  right: "d"
